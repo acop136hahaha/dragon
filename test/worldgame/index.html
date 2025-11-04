@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>大眾運輸查詢系統</title>
+ <link rel="stylesheet" href="style.css">
+ 
+</head>
+<body>
+  <header id="navbar">
+    <div id="logo">🚍 高雄大眾運輸</div>
+    <div>
+      <a href="login.php">登入</a>
+      <a href="road.php">系統管理</a>
+    </div>
+  </header>
+
+  <main>
+    <h1>大眾運輸查詢系統</h1>
+    <label for="route-select">選擇路線：</label>
+    <select id="route-select">
+      <option value="" disabled>請選擇路線</option>
+      <option value="route1">紅線</option>
+      <option value="route2">藍線</option>
+    </select>
+
+    <div id="route-map">
+      <!-- 範例站點資料 -->
+      <div class="station">
+        <div class="station-status">未發車</div>
+        <div class="station-point"></div>
+        <div class="station-name">台北車站</div>
+      </div>
+      <div class="station">
+        <div class="station-status">C12345 約 1 分鐘</div>
+        <div class="station-point"></div>
+        <div class="station-name">台大醫院</div>
+      </div>
+      <div class="station">
+        <div class="station-status">C54321 已到站</div>
+        <div class="station-point"></div>
+        <div class="station-name">公館</div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

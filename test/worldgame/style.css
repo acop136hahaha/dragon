@@ -1,0 +1,215 @@
+  body {
+      font-family: sans-serif;
+      margin: 0;
+      background-color: #f0f4f8;
+    }
+    #navbar {
+      background-color: #0ea5e9;
+      color: white;
+      padding: 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    #navbar #logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+    #navbar a {
+      color: white;
+      margin-left: 1rem;
+      text-decoration: none;
+    }
+    main {
+  padding: 2rem;
+  text-align: center;
+  margin: 50px auto;         /* 水平置中 */
+  max-width: 900px;          /* 限制最大寬度 */
+  background-color: white;   /* 可選，讓表單更清晰 */
+  border-radius: 12px;       /* 可選，美觀 */
+  box-shadow: 0 0 10px rgba(0,0,0,0.1); /* 可選，立體感 */
+}
+
+    #route-select {
+      padding: 0.5rem;
+      font-size: 1rem;
+      margin-bottom: 2rem;
+    }
+    #route-map {
+      width: 100%;
+      margin: 0 auto;
+      background-color: #22d3ee;
+      padding: 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      border-radius: 15px;
+
+      gap: 0.5rem;
+      box-shadow: 0 2 4px rgba(0,0,0,0.1);
+
+    }
+    .station {
+      width: 23%;
+      background: white;
+      padding: 1rem;
+      border-radius: 8px;
+      text-align: center;
+     /* box-shadow: 0 0 5px rgba(0,0,0,0.2);*/
+    }
+    .station-point {
+      width: 24px;
+      height: 24px;
+      background: #0f172a;
+      border-radius:50%;
+      margin: 0 auto;
+    }
+    .station-name {
+      margin-top: 0.5rem;
+      font-weight: bold;
+    }
+    .station-status {
+      margin-bottom: 0.5rem;
+      color: #334155;
+    }
+
+input[type="text"],
+input[type="password"],
+input[type="number"] {
+  display: block;
+  width: 300px;
+  padding: 10px 15px;
+  margin: 10px auto ;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: border-color 0.7s, box-shadow 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="number"]:focus {
+  border-color: #0078d4;
+  box-shadow: 0 0 6px rgba(0, 120, 212, 0.3);
+  outline: none;
+}
+
+button  {
+  padding: 10px 20px;
+  background-color: #0078d4;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin:5px 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+}
+.submit {
+  padding: 12px 20px;
+  background-color: #ff943d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin:5px 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  font-size:20px;
+
+}
+
+button:hover {
+  background-color: #005fa3;
+}
+
+.no {
+
+ padding: 12px 20px;
+  background-color: #ff0404;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin:5px 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  font-size:20px;
+        text-decoration: none;
+
+
+}
+
+ 
+.edit,.delete,.add{
+     padding: 8px 14px;
+  background-color: #0415ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin:5px 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  font-size:16px;
+  text-decoration: none;
+
+}
+.delete{
+
+  background-color: #ff0404;
+}
+.add{
+  background-color: rgb(45, 189, 65);
+}
+
+.road{
+  margin: 40px auto;
+  align-items: center;
+
+}
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+  }
+
+th{
+  background-color: #a4f4ff;
+ }
+  td{
+ background-color:#fdfadf ;
+   }
+  th, td {
+    padding: 20px 30px;
+    
+  }
+  td a{
+    text-decoration: none;
+  }
+ .pagebox{
+    margin: 10px auto;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    background-color:white;
+    width: 30%;
+    height: 100px;
+    text-align: center;
+    padding: 10px auto;
+    display: flex;
+
+    border-radius: 10px;
+    
+  }
+  .page{
+    margin: 10px auto;
+    background-color:white;
+    width: 22%;
+    height: 80px;
+    text-align: center;
+    padding: 10px auto;
+    border-radius: 10px;
+  }
+
+
+
+
+
+
+
